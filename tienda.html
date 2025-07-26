@@ -6,11 +6,14 @@
       <meta name="viewport" content="width=device-width, initial-scale=1">
       <meta name="viewport" content="initial-scale=1, maximum-scale=1">
       <title>Sufodap</title>
-      <meta name="keywords" content="Sufodap, SUFODAP, SufodapCorps, Sufodap Corps, Sufodapcorps, sufodap, pc gamers, tienda tecnologia,
-       pc, gamer, gamers, pcs, tienda, tecnologia, tecnology shop, tecnology, shop, intel, ryzen, Intel, Ryzen, Aorus, aorus,
-        Componentes de Ordenador, Componentes para Pc, componentes de ordenador, componentes para ordenador, componentes para pc">
+
+      <meta name="keywords" content="SUFODAP, SufodapCorps, Sufodap Corps, Sufodapcorps, sufodap, pc gamers, tienda tecnologia,
+      pc, gamer, gamers, pcs, tienda, tecnologia, tecnology shop, tecnology, shop, intel, ryzen, Intel, Ryzen, Aorus, aorus,
+       Componentes de Ordenador, Componentes para Pc, componentes de ordenador, componentes para ordenador, componentes para pc">
       <meta name="description" content="Tienda de tecnologia, descubre el futuro en nuestas manos, descubre el gamer que hay en ti">
-      <meta name="author" content="Santiago Cuadros Primiciero, Seir Alejandro Peña Zambrano, BHAS_PG57">
+      <meta name="author" content="Santiago Cuadros Primiciero, BHAS_PG57">
+      <meta name="robots" content="index, follow">
+      
       <link rel="stylesheet" href="css/bootstrap.min.css">
       <link rel="stylesheet" href="css/style.css">
       <link rel="stylesheet" href="css/responsive.css">
@@ -18,12 +21,47 @@
       <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
       <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen">
+      
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+    /* Color del título del submenú (ej: Nvidia, Radeon, Intel ARC) */
+    .custom-collapse > li > a {
+        color: #ff4444 !important;
+        font-weight: 600;
+    }
+
+    /* Ícono del submenú */
+    .custom-collapse > li > a i {
+        color: #ff4444 !important;
+    }
+
+    /* Enlaces internos dentro de los submenús (como ASUS, MSI...) */
+    .custom-collapse ul a {
+        color: #ffffff !important;
+        padding-left: 10px;
+    }
+
+    .custom-collapse ul a:hover {
+        color: #ff4444 !important;
+    }
+
+    /* Fondo de los submenús internos */
+    .custom-collapse ul {
+        background-color: #222 !important;
+        border-radius: 6px;
+        padding: 8px;
+    }
+    </style>
+
+
    </head>
+
+   <header>
    <body class="main-layout position_head">
       <div class="loader_bg">
          <div class="loader"><img src="images/carga.gif" alt="#" /></div>
-      </div>
-      <header>
+      </div>   
          <div class="header">
             <div class="container-fluid">
                <div class="row">
@@ -39,12 +77,12 @@
                   <div class="col-xl-9 col-lg-9 col-md-9 col-sm-9">
                      <nav class="navigation navbar navbar-expand-md navbar-dark ">
                         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample04" aria-controls="navbarsExample04" aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
+                        <span class="-iconavbar-togglern"></span>
                         </button>
                         <div class="collapse navbar-collapse" id="navbarsExample04">
                            <ul class="navbar-nav mr-auto">
-                              <li class="nav-item ">
-                                 <a class="nav-link" href="index.html">Mi casa</a>
+                              <li class="nav-item">
+                                 <a class="nav-link" href="index.html">Mi Casa</a>
                               </li>
                               <li class="nav-item">
                                  <a class="nav-link" href="proyectos.html">Proyectos</a>
@@ -65,7 +103,331 @@
                </div>
             </div>
          </div>
-      </header>
+   
+       
+ 
+   <div class="modal fade bg-white" id="templatemo_search" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+            <div class="w-100 pt-1 mb-5 text-right">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form action="" method="get" class="modal-content modal-body border-0 p-0">
+                <div class="input-group mb-2">
+                    <input type="text" class="form-control" id="inputModalSearch" name="q" placeholder="Search ...">
+                    <button type="submit" class="input-group-text bg-success text-light">
+                        <i class="fa fa-fw fa-search text-white"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+      <div class="container py-5">
+        <div class="row">
+
+            <div class="col-lg-3">
+                <h1 class="h2 pb-4">Categorias</h1>
+                <ul class="list-unstyled templatemo-accordion">
+                    <li class="pb-3">
+                        <a class="d-flex justify-content-between h3 text-decoration-none" 
+                            href="#collapseProcesador" 
+                            data-bs-toggle="collapse" 
+                            role="button" 
+                            aria-expanded="false" 
+                            aria-controls="collapseProcesador">Procesador
+                            <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
+                            </a>
+                        <ul id="collapseProcesador" class="collapse list-unstyled ps-3 custom-collapse">
+                        <li><a class="text-decoration-none" href="pg-intel.html">INTEL</a></li>
+                        <li><a class="text-decoration-none" href="#">RYZEN</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="pb-3">
+                    <a class="d-flex justify-content-between h3 text-decoration-none"
+                        href="#collapseTG"
+                        data-bs-toggle="collapse"
+                        role="button"
+                        aria-expanded="false"
+                        aria-controls="collapseTG">
+                        Tarjetas Gráficas
+                        <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
+                    </a>
+
+                    <!--Tarjetas Graficas-->
+
+                    <ul id="collapseTG" class="collapse list-unstyled ps-3 custom-collapse">
+                        
+                        <!-- NVIDIA -->
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuNvidia"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuNvidia">
+                            Nvidia
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuNvidia" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                            <li><a class="text-decoration-none" href="#">MSI</a></li>
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                        </ul>
+                        </li>
+
+                        <!-- RADEON -->
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuRadeon"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuRadeon">
+                            Radeon
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuRadeon" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">XFX</a></li>
+                            <li><a class="text-decoration-none" href="#">SAPPHIRE</a></li>
+                            <li><a class="text-decoration-none" href="#">POWER COLOR</a></li>
+                        </ul>
+                        </li>
+
+                        <!-- INTEL ARC -->
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuIntel"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuIntel">
+                            Intel ARC
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuIntel" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">ASRock</a></li>
+                            <li><a class="text-decoration-none" href="#">GUNNIR</a></li>
+                        </ul>
+                        </li>
+
+                    </ul>
+                    </li>
+
+
+                    <li class="pb-3">
+                        <a class="d-flex justify-content-between h3 text-decoration-none" 
+                          href="#collapseRAM" 
+                          data-bs-toggle="collapse" 
+                          role="button" 
+                          aria-expanded="false" 
+                          aria-controls="collapseRAM">Memorias RAM
+                          <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        </a>
+                        <ul id="collapseRAM" class="collapse list-unstyled ps-3 custom-collapse">
+                            <li><a class="text-decoration-none" href="#">GSKILL TRIDENT-Z</a></li>
+                            <li><a class="text-decoration-none" href="#">CORSAIR</a></li>
+                            <li><a class="text-decoration-none" href="#">PATRIOT</a></li>
+                            <li><a class="text-decoration-none" href="#">KINGSTONE</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="pb-3">
+                        <a class="d-flex justify-content-between h3 text-decoration-none" 
+                          href="#collapseMB" 
+                          data-bs-toggle="collapse" 
+                          role="button" 
+                          aria-expanded="false" 
+                          aria-controls="collapseMB">Mother Boards
+                          <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        </a>
+                        <ul id="collapseMB" class="collapse list-unstyled ps-3 custom-collapse">
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                            <li><a class="text-decoration-none" href="#">PALIT</a></li>
+                            <li><a class="text-decoration-none" href="#">MSI</a></li>
+                            <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                            <li><a class="text-decoration-none" href="#">PNY</a></li>
+                            <li><a class="text-decoration-none" href="#">ASROCK</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="pb-3">
+                        <a class="d-flex justify-content-between h3 text-decoration-none" 
+                          href="#collapseMB" 
+                          data-bs-toggle="collapse" 
+                          role="button" 
+                          aria-expanded="false" 
+                          aria-controls="collapseMB">Mother Boards
+                          <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        </a>
+                        <ul id="collapseMB" class="collapse list-unstyled ps-3 custom-collapse">
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                            <li><a class="text-decoration-none" href="#">PALIT</a></li>
+                            <li><a class="text-decoration-none" href="#">MSI</a></li>
+                            <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                            <li><a class="text-decoration-none" href="#">PNY</a></li>
+                            <li><a class="text-decoration-none" href="#">ASROCK</a></li>
+                        </ul>
+                    </li>
+
+                    
+                    <li class="pb-3">
+                        <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
+                            Fuiente de Poder
+                            <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        </a>
+                        <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                            <li><a class="text-decoration-none" href="#">COUGAR</a></li>
+                            <li><a class="text-decoration-none" href="#">AZZA</a></li>
+                            <li><a class="text-decoration-none" href="#">COOLER-MASTER</a></li>
+                            <li><a class="text-decoration-none" href="#">CORSAIR</a></li>
+                            <li><a class="text-decoration-none" href="#">XPG</a></li>
+                            <li><a class="text-decoration-none" href="#">THERMALTAKE</a></li>
+                        </ul>
+                    </li>
+                    <li class="pb-3">
+                        <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
+                            Disco Solido (SSD)
+                            <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        </a>
+                        <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                            <li><a class="text-decoration-none" href="#">PATRIOT</a></li>
+                            <li><a class="text-decoration-none" href="#">CRUCIAL</a></li>
+                            <li><a class="text-decoration-none" href="#">SAMSUNG</a></li>
+                            <li><a class="text-decoration-none" href="#">KINGSTONE</a></li>
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                        </ul>
+                    </li>
+                </li>
+                <li class="pb-3">
+                    <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
+                        Disco Mecanico (HDD)
+                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                    </a>
+                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                        <li><a class="text-decoration-none" href="#">SEGATE</a></li>
+                        <li><a class="text-decoration-none" href="#">THOSIBA</a></li>
+                        <li><a class="text-decoration-none" href="#">WESTER DIGITAL</a></li>
+                    </ul>
+                </li>
+                <li class="pb-3">
+                    <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
+                        Chasis (ATX, M-ATX. E-ATX)
+                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                    </a>
+                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                        <li><a class="text-decoration-none" href="#">COOLER MATER</a></li>
+                        <li><a class="text-decoration-none" href="#">XPG</a></li>
+                        <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                        <li><a class="text-decoration-none" href="#">WATTANA</a></li>
+                        <li><a class="text-decoration-none" href="#">THERMALTAKE</a></li>
+                        <li><a class="text-decoration-none" href="#">POWER GROUP</a></li>
+                    </ul>
+                </li>
+                <li class="pb-3">
+                    <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
+                        Refrigeracion
+                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                    </a>
+                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                        <li><a class="text-decoration-none" href="#">COOLER MASTER</a></li>
+                        <li><a class="text-decoration-none" href="#">COUGAR</a></li>
+                        <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                        <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a class="collapsed d-flex justify-content-between h3 text-dark text-decoration-none mr-3" href="#">
+                        ------------------------------------------------
+                    </a>
+                </li> 
+                <li class="pb-3">
+                    <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
+                        Monitores
+                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                    </a>
+                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                        <li><a class="text-decoration-none" href="#">LG</a></li>
+                        <li><a class="text-decoration-none" href="#">SAMSUNG</a></li>
+                        <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                        <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                        <li><a class="text-decoration-none" href="#">AOC</a></li>
+                    </ul>
+                </li>
+                <li class="pb-3">
+                    <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
+                        Teclado
+                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                    </a>
+                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                        <li><a class="text-decoration-none" href="#">LOGITECH</a></li>
+                        <li><a class="text-decoration-none" href="#">XPG</a></li>
+                        <li><a class="text-decoration-none" href="#">RAZER</a></li>
+                    </ul>
+                </li>
+                <li class="pb-3">
+                    <a class="collapsed d-flex justify-content-between h3 text-dark text-decoration-none mr-3" href="#">
+                        Mouse
+                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                    </a>
+                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                        <li><a class="text-decoration-none" href="#">LOGITECH</a></li>
+                        <li><a class="text-decoration-none" href="#">RAZER</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a class="collapsed d-flex justify-content-between h3 text-dark text-decoration-none mr-3" href="#">
+                        ------------------------------------------------
+                    </a>
+                </li> 
+                <li class="pb-3">
+                    <a class="collapsed d-flex justify-content-between h3 text-dark text-decoration-none mr-3" href="#">
+                        Portatiles
+                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                    </a>
+                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                        <li><a class="text-decoration-none" href="#">LENOVO</a></li>
+                        <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                        <li><a class="text-decoration-none" href="#">MSI</a></li>
+                        <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                    </ul>
+                </li>
+                <li class="pb-3">
+                    <a class="collapsed d-flex justify-content-between h3 text-dark text-decoration-none mr-3" href="#">
+                        All In One
+                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                    </a>
+                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                        <li><a class="text-decoration-none" href="#">LENOVO</a></li>
+                        <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                        <li><a class="text-decoration-none" href="#">HP</a></li>
+                    </ul>
+                </li>
+                </ul>
+            </div>
+            <div class="col-lg-9">
+                <div class="row">
+                    <!--
+                    <div class="col-md-6">
+                        <ul class="list-inline shop-top-menu pb-3 pt-1">
+                            <li class="list-inline-item">
+                                <a class="h3 text-dark text-decoration-none mr-3" href="#">Escritorio</a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a class="h3 text-dark text-decoration-none mr-3" href="#">Portatiles</a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a class="h3 text-dark text-decoration-none" href="#">All in ONE</a>
+                            </li>-
+                        </ul>
+                    </div> -->
+                    <div class="col-md-6 pb-4">
+                        <input type="text" id="searchInput" placeholder="Buscar palabras clave...">
+                        <button onclick="buscarPalabrasClave()">Buscar</button>
+                        <div id="resultados"></div>
+                    </div>
+                </div>
+                
       <div class="tienda">
          <div class="container">
             <div class="row">
@@ -77,106 +439,583 @@
                </div>
             </div>
          </div>
-         <div class="container-fluid">
-            <div class="row">
-               <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
-                  <div class="glasses_box">
-                     <figure><img src="images/astroa50.jpg" alt="Astro A50/Logitech"/></figure>
-                     <p>Diadema Logitech Astro A50</p>
-                     <h3><span class="blu">$</span> 1.390.000 COP</h3>                    
-                  </div>
-               </div>
-               <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
-                  <div class="glasses_box">
-                     <figure><img src="images/lg27gn65r.jpg" alt="27gn65r/LG"/></figure>
-                     <p>Monitor LG 27GN65R</p>
-                     <h3><span class="blu">$</span> 1.390.000 COP</h3>                     
-                  </div>
-               </div>
-               <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
-                  <div class="glasses_box">
-                     <figure><img src="images/Ryzen53600g.jpeg" alt="Ryzen 5 3600g/AMD"/></figure>
-                     <p>Procesador AMD Ryzen 5 5600G</p>
-                     <h3><span class="blu">$</span> 640.000 COP</h3>
-                  </div>
-               </div>
-               <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
-                  <div class="glasses_box">
-                     <figure><img src="images/b550elite.png" alt="B550 Elite AX V2/Aorus"/></figure>
-                     <p>Placa Base Aorus B550 Elite AX V2</p>
-                     <h3><span class="blu">$</span> 940.000 COP</h3>
+         <div class="row">
 
-                  </div>
-               </div>
-               <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
-                  <div class="glasses_box">
-                     <figure><img src="images/logitech-G305_1.jpg" alt="G305 Lightspeed/Logitech"/></figure>
-                     <p>Mouse Logitech G305 Lightspeed</p>
-                     <h3><span class="blu">$</span> 190.000 COP</h3> 
-                  </div>
-               </div>
-               <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
-                  <div class="glasses_box">
-                     <figure><img src="images/z906.png" alt="Z906 5.1/Logitech"/></figure>
-                     <p>Parlantes Logitech Z906 5.1</p>
-                     <h3><span class="blu">$</span> 1.350.000 COP</h3>
-                  </div>
-               </div>
-               <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
-                  <div class="glasses_box">
-                     <figure><img src="images/xpg8gb3200mhzddr4.jpeg" alt="xpg 8gb 3200mhz d41/XPG"/></figure>
-                     <p>RAM XPG 8GB 3200MHZ D41</p>
-                     <h3><span class="blu">$</span> 145.000 COP</h3>
-                  </div>
-               </div>
-               <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
-                  <div class="glasses_box">
-                     <figure><img src="images/xpg750wpylon80plusbronce.jpeg" alt="XPG 750W PYLON 80 PLUS BRONCE/XPG"/></figure>
-                     <p>Fuente de Poder XPG 750W PYLON 80 PLUS BRONCE</p>
-                     <h3><span class="blu">$</span> 350.000 COP</h3>
-                  </div>
-               </div>
-               <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
-                  <div class="glasses_box">
-                     <figure><img src="images/intel i9 14th.jpg" alt="Prosesador Intel i9 14TH"/></figure>
-                     <p>Procesador Intel Core i9 14900KF</p>
-                     <h3><span class="blu">$</span> 2.990.000 COP</h3>
-                  </div>
-               </div>
-               <div class="col-md-12">
-                  <a class="read_more" href="shop.html">Ver Más Productos</a>
-               </div>
-            </div> 
-         </div>
-      </div>
-      <footer>
-         <div class="footer">
+                    <div class="col-md-4">
+                        <div class="card mb-4 product-wap rounded-0">
+                            <div class="card rounded-0">
+                                <img class="card-img rounded-0 img-fluid" src="img/Paginas-unicas/ryzen 5 8600g monitor 100hz.jpg">
+                                <div class="card-img-overlay rounded-0 product-overlay d-flex align-items-center justify-content-center">
+                                    <ul class="list-unstyled">
+                                        <li><a class="btn btn-success text-white" href="equipo-1.html"><i class="far fa-heart"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="equipo-1.html"><i class="far fa-eye"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="equipo-1.html"><i class="fas fa-cart-plus"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <a href="Unica-pag/equipo-1.html" class="h3 text-decoration-none">Equipo de Temporada</a>
+                                <ul class="w-100 list-unstyled d-flex justify-content-between mb-0">
+                                    <li class="pt-2">
+                                        <span class="product-color-dot color-dot-red float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-blue float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-black float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-light float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-green float-left rounded-circle ml-1"></span>
+                                    </li>
+                                </ul>
+                                <ul class="list-unstyled d-flex justify-content-center mb-1">
+                                    <li>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                    </li>
+                                </ul>
+                                <p class="text-center mb-0">$2.760.000</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card mb-4 product-wap rounded-0">
+                            <div class="card rounded-0">
+                                <img class="card-img rounded-0 img-fluid" src="img/Paginas-unicas/R97950X3D.jpg">
+                                <div class="card-img-overlay rounded-0 product-overlay d-flex align-items-center justify-content-center">
+                                    <ul class="list-unstyled">
+                                        <li><a class="btn btn-success text-white" href="shop-single.html"><i class="far fa-heart"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="far fa-eye"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="fas fa-cart-plus"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <a href="shop-single.html" class="h3 text-decoration-none">AMD Ryzen™ 9 7950X3D</a>
+                                <ul class="w-100 list-unstyled d-flex justify-content-between mb-0">
+                                    <li class="pt-2">
+                                        <span class="product-color-dot color-dot-red float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-blue float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-black float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-light float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-green float-left rounded-circle ml-1"></span>
+                                    </li>
+                                </ul>
+                                <ul class="list-unstyled d-flex justify-content-center mb-1">
+                                    <li>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                    </li>
+                                </ul>
+                                <p class="text-center mb-0">$2.950.000</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card mb-4 product-wap rounded-0">
+                            <div class="card rounded-0">
+                                <img class="card-img rounded-0 img-fluid" src="img/Paginas-unicas/I914TH.jpg">
+                                <div class="card-img-overlay rounded-0 product-overlay d-flex align-items-center justify-content-center">
+                                    <ul class="list-unstyled">
+                                        <li><a class="btn btn-success text-white" href="shop-single.html"><i class="far fa-heart"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="far fa-eye"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="fas fa-cart-plus"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <a href="shop-single.html" class="h3 text-decoration-none">Intel Core i9-14900KF</a>
+                                <ul class="w-100 list-unstyled d-flex justify-content-between mb-0">
+                                    <li class="pt-2">
+                                        <span class="product-color-dot color-dot-red float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-blue float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-black float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-light float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-green float-left rounded-circle ml-1"></span>
+                                    </li>
+                                </ul>
+                                <ul class="list-unstyled d-flex justify-content-center mb-1">
+                                    <li>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                    </li>
+                                </ul>
+                                <p class="text-center mb-0">$2.760.000</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="card mb-4 product-wap rounded-0">
+                            <div class="card rounded-0">
+                                <img class="card-img rounded-0 img-fluid" src="img/Paginas-unicas/AORUS Gigabyte Z690 elite.jpg">
+                                <div class="card-img-overlay rounded-0 product-overlay d-flex align-items-center justify-content-center">
+                                    <ul class="list-unstyled">
+                                        <li><a class="btn btn-success text-white" href="shop-single.html"><i class="far fa-heart"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="far fa-eye"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="fas fa-cart-plus"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <a href="shop-single.html" class="h3 text-decoration-none">AORUS Gigabyte Z690 elite</a>
+                                <ul class="w-100 list-unstyled d-flex justify-content-between mb-0">
+                                    <li class="pt-2">
+                                        <span class="product-color-dot color-dot-red float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-blue float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-black float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-light float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-green float-left rounded-circle ml-1"></span>
+                                    </li>
+                                </ul>
+                                <ul class="list-unstyled d-flex justify-content-center mb-1">
+                                    <li>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                    </li>
+                                </ul>
+                                <p class="text-center mb-0">$1.270.000</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card mb-4 product-wap rounded-0">
+                            <div class="card rounded-0">
+                                <img class="card-img rounded-0 img-fluid" src="img/Paginas-unicas/mouselogikda.jpg">
+                                <div class="card-img-overlay rounded-0 product-overlay d-flex align-items-center justify-content-center">
+                                    <ul class="list-unstyled">
+                                        <li><a class="btn btn-success text-white" href="shop-single.html"><i class="far fa-heart"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="far fa-eye"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="fas fa-cart-plus"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <a href="shop-single.html" class="h3 text-decoration-none">MOUSE G502 HERO K/DA PARA JUEGOS DE ALTO RENDIMIENTO</a>
+                                <ul class="w-100 list-unstyled d-flex justify-content-between mb-0">
+                                    <li class="pt-2">
+                                        <span class="product-color-dot color-dot-red float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-blue float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-black float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-light float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-green float-left rounded-circle ml-1"></span>
+                                    </li>
+                                </ul>
+                                <ul class="list-unstyled d-flex justify-content-center mb-1">
+                                    <li>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                    </li>
+                                </ul>
+                                <p class="text-center mb-0">$</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card mb-4 product-wap rounded-0">
+                            <div class="card rounded-0">
+                                <img class="card-img rounded-0 img-fluid" src="img/Paginas-unicas/z790aorusmaster.jpg">
+                                <div class="card-img-overlay rounded-0 product-overlay d-flex align-items-center justify-content-center">
+                                    <ul class="list-unstyled">
+                                        <li><a class="btn btn-success text-white" href="shop-single.html"><i class="far fa-heart"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="far fa-eye"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="fas fa-cart-plus"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <a href="shop-single.html" class="h3 text-decoration-none">Gigabyte Z790 AORUS MASTER X Motherboard</a>
+                                <ul class="w-100 list-unstyled d-flex justify-content-between mb-0">
+                                    <li class="pt-2">
+                                        <span class="product-color-dot color-dot-red float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-blue float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-black float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-light float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-green float-left rounded-circle ml-1"></span>
+                                    </li>
+                                </ul>
+                                <ul class="list-unstyled d-flex justify-content-center mb-1">
+                                    <li>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                    </li>
+                                </ul>
+                                <p class="text-center mb-0">$</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card mb-4 product-wap rounded-0">
+                            <div class="card rounded-0">
+                                <img class="card-img rounded-0 img-fluid" src="img/Paginas-unicas/2093-amd-ryzen-5-5600g-6.jpg">
+                                <div class="card-img-overlay rounded-0 product-overlay d-flex align-items-center justify-content-center">
+                                    <ul class="list-unstyled">
+                                        <li><a class="btn btn-success text-white" href="shop-single.html"><i class="far fa-heart"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="far fa-eye"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="fas fa-cart-plus"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <a href="shop-single.html" class="h3 text-decoration-none">RYZEN 5 5600G 6 Nucleos - 12 Hilos AM4</a>
+                                <ul class="w-100 list-unstyled d-flex justify-content-between mb-0">
+                                    <li class="pt-2">
+                                        <span class="product-color-dot color-dot-red float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-blue float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-black float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-light float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-green float-left rounded-circle ml-1"></span>
+                                    </li>
+                                </ul>
+                                <ul class="list-unstyled d-flex justify-content-center mb-1">
+                                    <li>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                    </li>
+                                </ul>
+                                <p class="text-center mb-0">$580.000</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card mb-4 product-wap rounded-0">
+                            <div class="card rounded-0">
+                                <img class="card-img rounded-0 img-fluid" src="img/Paginas-unicas/DISCO_CRUCIAL_BX500_1TB.jpg">
+                                <div class="card-img-overlay rounded-0 product-overlay d-flex align-items-center justify-content-center">
+                                    <ul class="list-unstyled">
+                                        <li><a class="btn btn-success text-white" href="shop-single.html"><i class="far fa-heart"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="far fa-eye"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="fas fa-cart-plus"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <a href="shop-single.html" class="h3 text-decoration-none">DISCO CRUCIAL BX500 1TB</a>
+                                <ul class="w-100 list-unstyled d-flex justify-content-between mb-0">
+                                    <li class="pt-2">
+                                        <span class="product-color-dot color-dot-red float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-blue float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-black float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-light float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-green float-left rounded-circle ml-1"></span>
+                                    </li>
+                                </ul>
+                                <ul class="list-unstyled d-flex justify-content-center mb-1">
+                                    <li>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                    </li>
+                                </ul>
+                                <p class="text-center mb-0">$580.000</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card mb-4 product-wap rounded-0">
+                            <div class="card rounded-0">
+                                <img class="card-img rounded-0 img-fluid" src="img/Paginas-unicas/msib650mpzero.jpg">
+                                <div class="card-img-overlay rounded-0 product-overlay d-flex align-items-center justify-content-center">
+                                    <ul class="list-unstyled">
+                                        <li><a class="btn btn-success text-white" href="shop-single.html"><i class="far fa-heart"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="far fa-eye"></i></a></li>
+                                        <li><a class="btn btn-success text-white mt-2" href="shop-single.html"><i class="fas fa-cart-plus"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <a href="shop-single.html" class="h3 text-decoration-none">MSI B650M PROJECT ZERO WIFI AM5</a>
+                                <ul class="w-100 list-unstyled d-flex justify-content-between mb-0">
+                                    <li class="pt-2">
+                                        <span class="product-color-dot color-dot-red float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-blue float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-black float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-light float-left rounded-circle ml-1"></span>
+                                        <span class="product-color-dot color-dot-green float-left rounded-circle ml-1"></span>
+                                    </li>
+                                </ul>
+                                <ul class="list-unstyled d-flex justify-content-center mb-1">
+                                    <li>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                        <i class="text-warning fa fa-star"></i>
+                                    </li>
+                                </ul>
+                                <p class="text-center mb-0">$1.040.000</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                </div>
+                <div div="row">
+                    <ul class="pagination pagination-lg justify-content-end">
+                        <li class="page-item disabled">
+                            <a class="page-link active rounded-0 mr-3 shadow-sm border-top-0 border-left-0" href="#" tabindex="-1">1</a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link rounded-0 mr-3 shadow-sm border-top-0 border-left-0 text-dark" href="#">2</a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link rounded-0 shadow-sm border-top-0 border-left-0 text-dark" href="#">3</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </header>
+
+        <section class="bg-light py-5">
+        <div class="container my-4">
+            <div class="row text-center py-3">
+                <div class="col-lg-6 m-auto">
+                    <h1 class="h1">MARCAS</h1>
+                    <p>
+                        Contamos con una gran variedad de marcas como:
+                    </p>
+                </div>
+                <div class="col-lg-9 m-auto tempaltemo-carousel">
+                    <div class="row d-flex flex-row">
+                        <div class="col-1 align-self-center">
+                            <a class="h1" href="#multi-item-example" role="button" data-bs-slide="prev">
+                                <i class="text-light fas fa-chevron-left"></i>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <div class="carousel slide carousel-multi-item pt-2 pt-md-0" id="multi-item-example" data-bs-ride="carousel">
+                                <div class="carousel-inner product-links-wap" role="listbox">
+                                    <div class="carousel-item active">
+                                        <div class="row">
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/Nvidia.png" alt="Nvidia"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/Ryzen-RYZEN-Logo.wine.png" alt="RYZEN"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/png-clipart-intel-core-i3-logo.png" alt="INTEL"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/aorus-logo-1-1439x1536.png" alt="GIGABYTE"></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="row">
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/msi-225x225.png" alt="MSI"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/Asus-225x225.png" alt="ASUS"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/CoolerMaster-225x225.png" alt="COOLER MASTER"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/Gigabyte1-1-225x225.png" alt="AORUS"></a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <div class="row">
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/cougar5-225x225.png" alt="COUGAR"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/Logitech-225x225.png" alt="LOGITECH"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/hyperX-225x225.png" alt="KINGSTONE"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/MarcaXPG-225x225.png" alt="XPG"></a>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="carousel-item">
+                                        <div class="row">
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/Thermaltake-225x225.png" alt="THERMALTAKE"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/viper.patriot.logo.png" alt="PATRIOT"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/corsairnuevo-1-225x225.png" alt="CORSAIR"></a>
+                                            </div>
+                                            <div class="col-3 p-md-5">
+                                                <a href="#"><img class="img-fluid brand-img" src="img/logitech.g4-225x225.png" alt="LOGITECH"></a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-1 align-self-center">
+                            <a class="h1" href="#multi-item-example" role="button" data-bs-slide="next">
+                                <i class="text-light fas fa-chevron-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+         
+      <footer class="bg-dark" id="tempaltemo_footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-success border-bottom pb-3 border-light logo">Win Digital</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt fa-fw"></i>
+                            Carrera 15 #78 - 33 CC Unilago Local 2-311, Bogotá, Colombia
+                        </li>
+                        <li>
+                            <a class="text-decoration-none">Solo Whatsapp</a>
+                        </li>
+                        <li>
+                            <i class="fa fa-phone fa-fw"></i>
+                            <a class="text-decoration-none">+57 302 362 8285</a>
+                        </li>
+                        <li>
+                            <a class="text-decoration-none">Llamadas y Whatsapp</a>
+                        </li>
+                        <li>
+                            <i class="fa fa-phone fa-fw"></i>
+                            <a class="text-decoration-none">+57 317 317 5117</a>
+                        </li>
+                        <li>
+                            <i class="fa fa-phone fa-fw"></i>
+                            <a class="text-decoration-none">+57 314 378 3189</a>
+                        </li>
+
+                        <li>
+                            <i class="fa fa-envelope fa-fw"></i>
+                            <a class="text-decoration-none">windigital@hotmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-light border-bottom pb-3 border-light">Productos</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li><a class="text-decoration-none" href="shop.html">Prosesadores (Intel/AMD)</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Pacas Base</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Discos (SSD/HDD)</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Memoria RAM</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Tarjetas Graficas (Nvidia/Radeon)</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Chasis</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Perisfericos</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 pt-5">
+                    <h2 class="h2 text-light border-bottom pb-3 border-light">Navega por la Pagina</h2>
+                    <ul class="list-unstyled text-light footer-link-list">
+                        <li><a class="text-decoration-none" href="index.html">Inicio</a></li>
+                        <li><a class="text-decoration-none" href="shop.html">Tienda</a></li>
+                        <li><a class="text-decoration-none" href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="row text-light mb-4">
+                <div class="col-12 mb-3">
+                    <div class="w-100 my-3 border-top border-light"></div>
+                </div>
+                <div class="col-auto me-auto">
+                    <ul class="list-inline text-left footer-icons">
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="https://www.facebook.com/pcwindigital"><i class="fab fa-facebook-f fa-lg fa-fw"></i></a>
+                        </li>
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="https://www.instagram.com/windigitalpc/"><i class="fab fa-instagram fa-lg fa-fw"></i></a>
+                        </li>
+                        <li class="list-inline-item border border-light rounded-circle text-center">
+                            <a class="text-light text-decoration-none" target="_blank" href="https://www.youtube.com/@windigital3395"><i class="fab fa-youtube fa-lg fa-fw"></i></a>
+                        </li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-100 bg-black py-3">
             <div class="container">
-               <div class="row">
-                  <div class="col-md-8 offset-md-2">
-                     <ul class="location_icon">
-                        <li><a href="#"><i class="fa fa-map-marker" aria-hidden="true"></i></a><br>Bogotá-Colombia</li>
-                        <li><a href="#"><i class="fa fa-phone" aria-hidden="true"></i></a><br> +57 300 9981890 </li>
-                        <li><a href="#"><i class="fa fa-envelope" aria-hidden="true"></i></a><br>SufodapLogistics@hotmail.com</li>
-                     </ul>
-                  </div>
-               </div>
+                <div class="row pt-2">
+                    <div class="col-12">
+                        <p class="text-left text-light">
+                            Copyright &copy; 2024 Win Digital PC 
+                        </p>
+                    </div>
+                </div>
             </div>
-            <div class="copyright">
-               <div class="container">
-                  <div class="row">
-                     <div class="col-md-12">
-                        <p>Sufodap© 2024 All Rights Reserved</p>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-      </footer>
+        </div>
+    </footer>
+
+
+
+    <script>
+        function buscarPalabrasClave() {
+          const input = document.getElementById('searchInput').value.toLowerCase();
+          const contenido = document.body.innerText.toLowerCase();
+          const resultadosElement = document.getElementById('resultados');
+      
+          if (contenido.includes(input)) {
+            resultadosElement.innerText = `Se encontró la palabra clave "${input}" en la página.`;
+            // Aplicar subrayado a las palabras clave
+            const regex = new RegExp(input, 'gi');
+            resultadosElement.innerHTML = resultadosElement.innerHTML.replace(regex, '<span class="subrayado">$&</span>');
+          } else {
+            resultadosElement.innerText = `La palabra clave "${input}" no se encontró en la página.`;
+          }
+        }
+      </script>
+      
       <script src="js/jquery.min.js"></script>
       <script src="js/bootstrap.bundle.min.js"></script>
       <script src="js/jquery-3.0.0.min.js"></script>
       <script src="js/custom.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
    </body>
 </html>
 
