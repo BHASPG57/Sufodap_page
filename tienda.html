@@ -21,8 +21,17 @@
       <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
       <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen">
-      
+      <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+        <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        </style>
+
 
     <style>
     /* Color del título del submenú (ej: Nvidia, Radeon, Intel ARC) */
@@ -54,6 +63,22 @@
     }
     </style>
 
+    <style>
+    a:hover {
+        color: #b30000 !important; /* Rojo oscuro */
+    }
+    </style>
+   
+<style>
+  .resaltado {
+    background-color: #ffdddd;
+    color: #b30000;
+    font-weight: bold;
+    padding: 0 3px;
+    border-radius: 3px;
+  }
+</style>
+
 
    </head>
 
@@ -82,7 +107,7 @@
                         <div class="collapse navbar-collapse" id="navbarsExample04">
                            <ul class="navbar-nav mr-auto">
                               <li class="nav-item">
-                                 <a class="nav-link" href="index.html">Mi Casa</a>
+                                 <a class="nav-link" href="index.html">Home</a>
                               </li>
                               <li class="nav-item">
                                  <a class="nav-link" href="proyectos.html">Proyectos</a>
@@ -97,6 +122,10 @@
                                  <a class="nav-link" href="contact.html">Contactanos</a>
                               </li>
                            </ul>
+                            <form class="d-flex ms-auto" onsubmit="buscarPalabrasClave(); return false;" style="display: flex; align-items: center; margin-left: auto;">
+                                <input class="form-control me-2" type="search" id="searchInput" placeholder="Buscar..." aria-label="Buscar" style="border-radius: 20px; padding: 5px 10px; margin-right: 10px;">
+                                <button class="btn btn-danger" type="submit" style="border-radius: 20px; padding: 5px 15px;">Buscar</button>
+                            </form>
                         </div>
                      </nav>
                   </div>
@@ -252,30 +281,14 @@
 
                     <li class="pb-3">
                         <a class="d-flex justify-content-between h3 text-decoration-none" 
-                          href="#collapseMB" 
+                          href="#collapseFP" 
                           data-bs-toggle="collapse" 
                           role="button" 
                           aria-expanded="false" 
-                          aria-controls="collapseMB">Mother Boards
+                          aria-controls="collapseFP">Fuentes de Poder
                           <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
                         </a>
-                        <ul id="collapseMB" class="collapse list-unstyled ps-3 custom-collapse">
-                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
-                            <li><a class="text-decoration-none" href="#">PALIT</a></li>
-                            <li><a class="text-decoration-none" href="#">MSI</a></li>
-                            <li><a class="text-decoration-none" href="#">ASUS</a></li>
-                            <li><a class="text-decoration-none" href="#">PNY</a></li>
-                            <li><a class="text-decoration-none" href="#">ASROCK</a></li>
-                        </ul>
-                    </li>
-
-                    
-                    <li class="pb-3">
-                        <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
-                            Fuiente de Poder
-                            <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
-                        </a>
-                        <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                        <ul id="collapseFP" class="collapse list-unstyled ps-3 custom-collapse">
                             <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
                             <li><a class="text-decoration-none" href="#">COUGAR</a></li>
                             <li><a class="text-decoration-none" href="#">AZZA</a></li>
@@ -285,148 +298,383 @@
                             <li><a class="text-decoration-none" href="#">THERMALTAKE</a></li>
                         </ul>
                     </li>
+
+                    
                     <li class="pb-3">
-                        <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
-                            Disco Solido (SSD)
-                            <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                    <a class="d-flex justify-content-between h3 text-decoration-none"
+                        href="#collapseALI"
+                        data-bs-toggle="collapse"
+                        role="button"
+                        aria-expanded="false"
+                        aria-controls="collapseALI">
+                        Almacenamiento Interno
+                        <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
+                    </a>
+
+                    <ul id="collapseALI" class="collapse list-unstyled ps-3 custom-collapse">
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuHDD"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuHDD">
+                            HDD
+                            <i class="fa fa-fw fa-chevron-down"></i>
                         </a>
-                        <ul id="collapseThree" class="collapse list-unstyled pl-3">
+                        <ul id="submenuHDD" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                            <li><a class="text-decoration-none" href="#">MSI</a></li>
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                        </ul>
+                        </li>
+
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuSSD25"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuSSD25">
+                            SSD 2.5
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuSSD25" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">PATRIOT</a></li>
+                            <li><a class="text-decoration-none" href="#">CRUCIAL</a></li>
+                            <li><a class="text-decoration-none" href="#">SAMSUNG</a></li>
+                            <li><a class="text-decoration-none" href="#">KINGSTONE</a></li>
+                        </ul>
+                        </li>
+
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuSSDM2"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuSSDM2">
+                            SSD M.2
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuSSDM2" class="collapse list-unstyled ps-3">
                             <li><a class="text-decoration-none" href="#">PATRIOT</a></li>
                             <li><a class="text-decoration-none" href="#">CRUCIAL</a></li>
                             <li><a class="text-decoration-none" href="#">SAMSUNG</a></li>
                             <li><a class="text-decoration-none" href="#">KINGSTONE</a></li>
                             <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
                         </ul>
+                        </li>
+                    </ul>
                     </li>
-                </li>
-                <li class="pb-3">
-                    <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
-                        Disco Mecanico (HDD)
-                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+
+                    <li class="pb-3">
+                    <a class="d-flex justify-content-between h3 text-decoration-none"
+                        href="#collapseCHASI"
+                        data-bs-toggle="collapse"
+                        role="button"
+                        aria-expanded="false"
+                        aria-controls="collapseCHASI">
+                        Chasis
+                        <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
                     </a>
-                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
-                        <li><a class="text-decoration-none" href="#">SEGATE</a></li>
-                        <li><a class="text-decoration-none" href="#">THOSIBA</a></li>
-                        <li><a class="text-decoration-none" href="#">WESTER DIGITAL</a></li>
+
+                    <ul id="collapseCHASI" class="collapse list-unstyled ps-3 custom-collapse">
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuATX"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuATX">
+                            ATX
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuATX" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">COOLER MATER</a></li>
+                            <li><a class="text-decoration-none" href="#">XPG</a></li>
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                            <li><a class="text-decoration-none" href="#">WATTANA</a></li>
+                            <li><a class="text-decoration-none" href="#">THERMALTAKE</a></li>
+                            <li><a class="text-decoration-none" href="#">POWER GROUP</a></li>
+                        </ul>
+                        </li>
+
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuMATX"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submeMATX">
+                            MICRO-ATX
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submeMATX" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">COOLER MATER</a></li>
+                            <li><a class="text-decoration-none" href="#">XPG</a></li>
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                            <li><a class="text-decoration-none" href="#">WATTANA</a></li>
+                            <li><a class="text-decoration-none" href="#">THERMALTAKE</a></li>
+                            <li><a class="text-decoration-none" href="#">POWER GROUP</a></li>
+                        </ul>
+                        </li>
+
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuMINIATX"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuMINIATX">
+                            MINI-ATX
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuMINIATX" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">COOLER MATER</a></li>
+                            <li><a class="text-decoration-none" href="#">XPG</a></li>
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                            <li><a class="text-decoration-none" href="#">WATTANA</a></li>
+                            <li><a class="text-decoration-none" href="#">THERMALTAKE</a></li>
+                            <li><a class="text-decoration-none" href="#">POWER GROUP</a></li>
+                        </ul>
+                        </li>
+
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuEATX"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuEATX">
+                            E-ATX
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuEATX" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">COOLER MATER</a></li>
+                            <li><a class="text-decoration-none" href="#">XPG</a></li>
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                            <li><a class="text-decoration-none" href="#">WATTANA</a></li>
+                            <li><a class="text-decoration-none" href="#">THERMALTAKE</a></li>
+                            <li><a class="text-decoration-none" href="#">POWER GROUP</a></li>
+                        </ul>
+                        </li>
                     </ul>
-                </li>
-                <li class="pb-3">
-                    <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
-                        Chasis (ATX, M-ATX. E-ATX)
-                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
-                    </a>
-                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
-                        <li><a class="text-decoration-none" href="#">COOLER MATER</a></li>
-                        <li><a class="text-decoration-none" href="#">XPG</a></li>
-                        <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
-                        <li><a class="text-decoration-none" href="#">WATTANA</a></li>
-                        <li><a class="text-decoration-none" href="#">THERMALTAKE</a></li>
-                        <li><a class="text-decoration-none" href="#">POWER GROUP</a></li>
-                    </ul>
-                </li>
-                <li class="pb-3">
-                    <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
+                    </li>
+
+                    <li class="pb-3">
+                    <a class="d-flex justify-content-between h3 text-decoration-none"
+                        href="#collapseREG"
+                        data-bs-toggle="collapse"
+                        role="button"
+                        aria-expanded="false"
+                        aria-controls="collapseREG">
                         Refrigeracion
-                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
                     </a>
-                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
-                        <li><a class="text-decoration-none" href="#">COOLER MASTER</a></li>
-                        <li><a class="text-decoration-none" href="#">COUGAR</a></li>
-                        <li><a class="text-decoration-none" href="#">ASUS</a></li>
-                        <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+
+                    <ul id="collapseREG" class="collapse list-unstyled ps-3 custom-collapse">
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuAIRE"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuAIRE">
+                            Aire
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuAIRE" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">COOLER MASTER</a></li>
+                            <li><a class="text-decoration-none" href="#">COUGAR</a></li>
+                            <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                        </ul>
+                        </li>
+
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuLIQ"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuLIQ">
+                            Liquida
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuLIQ" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">COOLER MASTER</a></li>
+                            <li><a class="text-decoration-none" href="#">COUGAR</a></li>
+                            <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                        </ul>
+                        </li>
                     </ul>
-                </li>
+                    </li>
+               
                 <li>
                     <a class="collapsed d-flex justify-content-between h3 text-dark text-decoration-none mr-3" href="#">
                         ------------------------------------------------
                     </a>
                 </li> 
+
                 <li class="pb-3">
-                    <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
-                        Monitores
-                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        <a class="d-flex justify-content-between h3 text-decoration-none" 
+                          href="#collapseMT" 
+                          data-bs-toggle="collapse" 
+                          role="button" 
+                          aria-expanded="false" 
+                          aria-controls="collapseMT">Monitores
+                          <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        </a>
+                        <ul id="collapseMT" class="collapse list-unstyled ps-3 custom-collapse">
+                            <li><a class="text-decoration-none" href="#">LG</a></li>
+                            <li><a class="text-decoration-none" href="#">SAMSUNG</a></li>
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                            <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                            <li><a class="text-decoration-none" href="#">AOC</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="pb-3">
+                        <a class="d-flex justify-content-between h3 text-decoration-none" 
+                          href="#collapseTE" 
+                          data-bs-toggle="collapse" 
+                          role="button" 
+                          aria-expanded="false" 
+                          aria-controls="collapseTE">Teclado
+                          <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        </a>
+                        <ul id="collapseTE" class="collapse list-unstyled ps-3 custom-collapse">
+                            <li><a class="text-decoration-none" href="#">LOGITECH</a></li>
+                            <li><a class="text-decoration-none" href="#">XPG</a></li>
+                            <li><a class="text-decoration-none" href="#">RAZER</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="pb-3">
+                        <a class="d-flex justify-content-between h3 text-decoration-none" 
+                          href="#collapseMO" 
+                          data-bs-toggle="collapse" 
+                          role="button" 
+                          aria-expanded="false" 
+                          aria-controls="collapseMO">Mouse
+                          <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        </a>
+                        <ul id="collapseMO" class="collapse list-unstyled ps-3 custom-collapse">
+                            <li><a class="text-decoration-none" href="#">LOGITECH</a></li>
+                            <li><a class="text-decoration-none" href="#">RAZER</a></li>
+                            <li><a class="text-decoration-none" href="#">GENIUS</a></li>
+                        </ul>
+                    </li>
+
+
+               <li class="pb-3">
+                    <a class="d-flex justify-content-between h3 text-decoration-none"
+                        href="#collapseALE"
+                        data-bs-toggle="collapse"
+                        role="button"
+                        aria-expanded="false"
+                        aria-controls="collapseALE">
+                        Almacenamiento Externo
+                        <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
                     </a>
-                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
-                        <li><a class="text-decoration-none" href="#">LG</a></li>
-                        <li><a class="text-decoration-none" href="#">SAMSUNG</a></li>
-                        <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
-                        <li><a class="text-decoration-none" href="#">ASUS</a></li>
-                        <li><a class="text-decoration-none" href="#">AOC</a></li>
+
+
+                    <ul id="collapseALE" class="collapse list-unstyled ps-3 custom-collapse">
+                        
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuHDDE"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuHDDE">
+                            Disco Duro Externo
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuHDDE" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">THOSIBA</a></li>
+                        </ul>
+                        </li>
+
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuSSDE"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuSSDE">
+                            Disco Externo SSD
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuSSDE" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">ADATA</a></li>
+                        </ul>
+                        </li>
+
+                        <li>
+                        <a class="d-flex justify-content-between text-decoration-none"
+                            href="#submenuUSB"
+                            data-bs-toggle="collapse"
+                            role="button"
+                            aria-expanded="false"
+                            aria-controls="submenuUSB">
+                            USB
+                            <i class="fa fa-fw fa-chevron-down"></i>
+                        </a>
+                        <ul id="submenuUSB" class="collapse list-unstyled ps-3">
+                            <li><a class="text-decoration-none" href="#">KINGSTONE/a></li>
+                        </ul>
+                        </li>
+
                     </ul>
-                </li>
-                <li class="pb-3">
-                    <a class="collapsed d-flex justify-content-between h3 text-decoration-none" href="#">
-                        Teclado
-                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
-                    </a>
-                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
-                        <li><a class="text-decoration-none" href="#">LOGITECH</a></li>
-                        <li><a class="text-decoration-none" href="#">XPG</a></li>
-                        <li><a class="text-decoration-none" href="#">RAZER</a></li>
-                    </ul>
-                </li>
-                <li class="pb-3">
-                    <a class="collapsed d-flex justify-content-between h3 text-dark text-decoration-none mr-3" href="#">
-                        Mouse
-                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
-                    </a>
-                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
-                        <li><a class="text-decoration-none" href="#">LOGITECH</a></li>
-                        <li><a class="text-decoration-none" href="#">RAZER</a></li>
-                    </ul>
-                </li>
+                    </li>
+
                 <li>
                     <a class="collapsed d-flex justify-content-between h3 text-dark text-decoration-none mr-3" href="#">
                         ------------------------------------------------
                     </a>
                 </li> 
+
                 <li class="pb-3">
-                    <a class="collapsed d-flex justify-content-between h3 text-dark text-decoration-none mr-3" href="#">
-                        Portatiles
-                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
-                    </a>
-                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
-                        <li><a class="text-decoration-none" href="#">LENOVO</a></li>
-                        <li><a class="text-decoration-none" href="#">ASUS</a></li>
-                        <li><a class="text-decoration-none" href="#">MSI</a></li>
-                        <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
-                    </ul>
-                </li>
-                <li class="pb-3">
-                    <a class="collapsed d-flex justify-content-between h3 text-dark text-decoration-none mr-3" href="#">
-                        All In One
-                        <i class="pull-right fa fa-fw fa-chevron-circle-down mt-1"></i>
-                    </a>
-                    <ul id="collapseThree" class="collapse list-unstyled pl-3">
-                        <li><a class="text-decoration-none" href="#">LENOVO</a></li>
-                        <li><a class="text-decoration-none" href="#">ASUS</a></li>
-                        <li><a class="text-decoration-none" href="#">HP</a></li>
-                    </ul>
-                </li>
+                        <a class="d-flex justify-content-between h3 text-decoration-none" 
+                          href="#collapsePO" 
+                          data-bs-toggle="collapse" 
+                          role="button" 
+                          aria-expanded="false" 
+                          aria-controls="collapsePO">Portatiles
+                          <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        </a>
+                        <ul id="collapsePO" class="collapse list-unstyled ps-3 custom-collapse">
+                            <li><a class="text-decoration-none" href="#">LENOVO</a></li>
+                            <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                            <li><a class="text-decoration-none" href="#">MSI</a></li>
+                            <li><a class="text-decoration-none" href="#">GIGABYTE</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="pb-3">
+                        <a class="d-flex justify-content-between h3 text-decoration-none" 
+                          href="#collapseAIO" 
+                          data-bs-toggle="collapse" 
+                          role="button" 
+                          aria-expanded="false" 
+                          aria-controls="collapseAIO">All In One
+                          <i class="fa fa-fw fa-chevron-circle-down mt-1"></i>
+                        </a>
+                        <ul id="collapseAIO" class="collapse list-unstyled ps-3 custom-collapse">
+                            <li><a class="text-decoration-none" href="#">LENOVO</a></li>
+                            <li><a class="text-decoration-none" href="#">ASUS</a></li>
+                            <li><a class="text-decoration-none" href="#">HP</a></li>
+                        </ul>
+                    </li>
+
                 </ul>
             </div>
             <div class="col-lg-9">
-                <div class="row">
-                    <!--
-                    <div class="col-md-6">
-                        <ul class="list-inline shop-top-menu pb-3 pt-1">
-                            <li class="list-inline-item">
-                                <a class="h3 text-dark text-decoration-none mr-3" href="#">Escritorio</a>
-                            </li>
-                            <li class="list-inline-item">
-                                <a class="h3 text-dark text-decoration-none mr-3" href="#">Portatiles</a>
-                            </li>
-                            <li class="list-inline-item">
-                                <a class="h3 text-dark text-decoration-none" href="#">All in ONE</a>
-                            </li>-
-                        </ul>
-                    </div> -->
-                    <div class="col-md-6 pb-4">
-                        <input type="text" id="searchInput" placeholder="Buscar palabras clave...">
-                        <button onclick="buscarPalabrasClave()">Buscar</button>
-                        <div id="resultados"></div>
-                    </div>
-                </div>
+                <div id="resultados" style="margin-top: 20px;"></div>
+
                 
       <div class="tienda">
          <div class="container">
@@ -816,7 +1064,7 @@
                                     <div class="carousel-item active">
                                         <div class="row">
                                             <div class="col-3 p-md-5">
-                                                <a href="#"><img class="img-fluid brand-img" src="img/Nvidia.png" alt="Nvidia"></a>
+                                                <a href="#"><img class="img-fluid brand-img" src="img/nvidia.png" alt="Nvidia"></a>
                                             </div>
                                             <div class="col-3 p-md-5">
                                                 <a href="#"><img class="img-fluid brand-img" src="img/Ryzen-RYZEN-Logo.wine.png" alt="RYZEN"></a>
@@ -896,120 +1144,130 @@
 
 
 
-         
-      <footer class="bg-dark" id="tempaltemo_footer">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-md-4 pt-5">
-                    <h2 class="h2 text-success border-bottom pb-3 border-light logo">Win Digital</h2>
-                    <ul class="list-unstyled text-light footer-link-list">
-                        <li>
-                            <i class="fas fa-map-marker-alt fa-fw"></i>
-                            Carrera 15 #78 - 33 CC Unilago Local 2-311, Bogotá, Colombia
-                        </li>
-                        <li>
-                            <a class="text-decoration-none">Solo Whatsapp</a>
-                        </li>
-                        <li>
-                            <i class="fa fa-phone fa-fw"></i>
-                            <a class="text-decoration-none">+57 302 362 8285</a>
-                        </li>
-                        <li>
-                            <a class="text-decoration-none">Llamadas y Whatsapp</a>
-                        </li>
-                        <li>
-                            <i class="fa fa-phone fa-fw"></i>
-                            <a class="text-decoration-none">+57 317 317 5117</a>
-                        </li>
-                        <li>
-                            <i class="fa fa-phone fa-fw"></i>
-                            <a class="text-decoration-none">+57 314 378 3189</a>
-                        </li>
-
-                        <li>
-                            <i class="fa fa-envelope fa-fw"></i>
-                            <a class="text-decoration-none">windigital@hotmail.com</a>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="col-md-4 pt-5">
-                    <h2 class="h2 text-light border-bottom pb-3 border-light">Productos</h2>
-                    <ul class="list-unstyled text-light footer-link-list">
-                        <li><a class="text-decoration-none" href="shop.html">Prosesadores (Intel/AMD)</a></li>
-                        <li><a class="text-decoration-none" href="shop.html">Pacas Base</a></li>
-                        <li><a class="text-decoration-none" href="shop.html">Discos (SSD/HDD)</a></li>
-                        <li><a class="text-decoration-none" href="shop.html">Memoria RAM</a></li>
-                        <li><a class="text-decoration-none" href="shop.html">Tarjetas Graficas (Nvidia/Radeon)</a></li>
-                        <li><a class="text-decoration-none" href="shop.html">Chasis</a></li>
-                        <li><a class="text-decoration-none" href="shop.html">Perisfericos</a></li>
-                    </ul>
-                </div>
-
-                <div class="col-md-4 pt-5">
-                    <h2 class="h2 text-light border-bottom pb-3 border-light">Navega por la Pagina</h2>
-                    <ul class="list-unstyled text-light footer-link-list">
-                        <li><a class="text-decoration-none" href="index.html">Inicio</a></li>
-                        <li><a class="text-decoration-none" href="shop.html">Tienda</a></li>
-                        <li><a class="text-decoration-none" href="contact.html">Contacto</a></li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <div class="row text-light mb-4">
-                <div class="col-12 mb-3">
-                    <div class="w-100 my-3 border-top border-light"></div>
-                </div>
-                <div class="col-auto me-auto">
-                    <ul class="list-inline text-left footer-icons">
-                        <li class="list-inline-item border border-light rounded-circle text-center">
-                            <a class="text-light text-decoration-none" target="_blank" href="https://www.facebook.com/pcwindigital"><i class="fab fa-facebook-f fa-lg fa-fw"></i></a>
-                        </li>
-                        <li class="list-inline-item border border-light rounded-circle text-center">
-                            <a class="text-light text-decoration-none" target="_blank" href="https://www.instagram.com/windigitalpc/"><i class="fab fa-instagram fa-lg fa-fw"></i></a>
-                        </li>
-                        <li class="list-inline-item border border-light rounded-circle text-center">
-                            <a class="text-light text-decoration-none" target="_blank" href="https://www.youtube.com/@windigital3395"><i class="fab fa-youtube fa-lg fa-fw"></i></a>
-                        </li>
-                    </ul>
-                </div>
-                </div>
-            </div>
+    <!-- Footer -->
+    <footer style="background-color: #b30000; color: white; font-family: 'Poppins', sans-serif;" class="text-white pt-4">
+    <div class="container">
+        <div class="row">
+        <!-- Columna 1 -->
+        <div class="col-md-4 mb-4">
+            <h4 style="font-weight: 700;">SUFODAP</h4>
+            <hr style="border-color: white;">
+            <p>Solo tienda Virtual y Números de teléfono, Próximamente tienda física</p>
+            <p>
+            Solo Whatsapp<br>
+            <i class="fa fa-phone"></i> +57 324 4793906<br>
+            Llamadas y Whatsapp<br>
+            <i class="fa fa-phone"></i> +57 316 577 5902<br>
+            <i class="fa fa-envelope"></i> SufodapLogistics@hotmail.com
+            </p>
         </div>
 
-        <div class="w-100 bg-black py-3">
-            <div class="container">
-                <div class="row pt-2">
-                    <div class="col-12">
-                        <p class="text-left text-light">
-                            Copyright &copy; 2024 Win Digital PC 
-                        </p>
-                    </div>
-                </div>
-            </div>
+        <!-- Columna 2 -->
+        <div class="col-md-4 mb-4">
+            <h4 style="font-weight: 700;">Productos</h4>
+            <hr style="border-color: white;">
+            <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Procesadores (Intel/AMD)</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Placas Base</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Discos (SSD/HDD)</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Memoria RAM</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Tarjetas Gráficas</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Chasis</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Periféricos</a></li>
+            </ul>
         </div>
+
+        <!-- Columna 3 -->
+        <div class="col-md-4 mb-4">
+            <h4 style="font-weight: 700;">Navega por la Página</h4>
+            <hr style="border-color: white;">
+            <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Inicio</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Proyectos</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Tienda</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Lista de Precios</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Contacto</a></li>
+            </ul>
+        </div>
+        </div>
+        <hr style="border-color: rgba(255,255,255,0.3);">
+        <p class="text-center mb-0" style="font-size: 0.9rem;">
+        &copy; <script>document.write(new Date().getFullYear());</script> SUFODAP - Todos los derechos reservados
+        </p>
+    </div>
     </footer>
 
+            <footer class="footer py-3 bg-dark text-light text-center">
+        <div class="container">
+            <p class="small mb-0">
+            &copy; <script>document.write(new Date().getFullYear());</script>
+            Created With Visual Studio Code 
+            <i class="ti-world"></i>
+            by 
+            <a href="https://www.instagram.com/bhas_pg57/" target="_blank">
+                <span class="text-danger" title="Estudiante de la Facultad de Ingeniería">
+                Santiago Primiciero - BHAS_PG57
+                </span>
+            </a>
+            </p>
+        </div>
+        </footer>
 
 
-    <script>
-        function buscarPalabrasClave() {
-          const input = document.getElementById('searchInput').value.toLowerCase();
-          const contenido = document.body.innerText.toLowerCase();
-          const resultadosElement = document.getElementById('resultados');
-      
-          if (contenido.includes(input)) {
-            resultadosElement.innerText = `Se encontró la palabra clave "${input}" en la página.`;
-            // Aplicar subrayado a las palabras clave
-            const regex = new RegExp(input, 'gi');
-            resultadosElement.innerHTML = resultadosElement.innerHTML.replace(regex, '<span class="subrayado">$&</span>');
-          } else {
-            resultadosElement.innerText = `La palabra clave "${input}" no se encontró en la página.`;
-          }
+<script>
+  function buscarPalabrasClave() {
+    const input = document.getElementById('searchInput').value.trim().toLowerCase();
+    const resultadosElement = document.getElementById('resultados');
+
+    // Limpiar resultados previos
+    document.querySelectorAll('.resaltado').forEach(el => {
+      const parent = el.parentNode;
+      parent.replaceChild(document.createTextNode(el.textContent), el);
+      parent.normalize();
+    });
+
+    if (!input) {
+      resultadosElement.innerText = 'Por favor escribe una palabra clave.';
+      return;
+    }
+
+    const contenido = document.body;
+    let encontrado = false;
+
+    const walkDOM = node => {
+      if (node.nodeType === 3) {
+        const textoOriginal = node.nodeValue;
+        const index = textoOriginal.toLowerCase().indexOf(input);
+        if (index !== -1) {
+          const span = document.createElement('span');
+          span.className = 'resaltado';
+          span.textContent = textoOriginal.substr(index, input.length);
+
+          const before = document.createTextNode(textoOriginal.substring(0, index));
+          const after = document.createTextNode(textoOriginal.substring(index + input.length));
+
+          const fragment = document.createDocumentFragment();
+          fragment.appendChild(before);
+          fragment.appendChild(span);
+          fragment.appendChild(after);
+
+          node.parentNode.replaceChild(fragment, node);
+          encontrado = true;
         }
-      </script>
+      } else if (node.nodeType === 1 && node.childNodes && !['SCRIPT', 'STYLE'].includes(node.tagName)) {
+        node.childNodes.forEach(walkDOM);
+      }
+    };
+
+    walkDOM(contenido);
+
+    if (encontrado) {
+      resultadosElement.innerText = `Se encontró la palabra clave "${input}" resaltada en la página.`;
+    } else {
+      resultadosElement.innerText = `La palabra clave "${input}" no se encontró.`;
+    }
+  }
+</script>
       
       <script src="js/jquery.min.js"></script>
       <script src="js/bootstrap.bundle.min.js"></script>
