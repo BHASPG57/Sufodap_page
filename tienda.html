@@ -8,12 +8,29 @@
       <title>Sufodap</title>
 
       <meta name="keywords" content="SUFODAP, SufodapCorps, Sufodap Corps, Sufodapcorps, sufodap, pc gamers, tienda tecnologia,
-      pc, gamer, gamers, pcs, tienda, tecnologia, tecnology shop, tecnology, shop, intel, ryzen, Intel, Ryzen, Aorus, aorus,
-       Componentes de Ordenador, Componentes para Pc, componentes de ordenador, componentes para ordenador, componentes para pc">
+       pc, gamer, gamers, pcs, tienda, tecnologia, tecnology shop, tecnology, shop, intel, ryzen, Intel, Ryzen, Aorus, aorus,
+       Componentes de Ordenador, Componentes para Pc, componentes de ordenador, componentes para ordenador, componentes para pc, 
+       tienda tecnología, componentes electrónicos, computadores, pc gamer, ingeniería, oficina, educación, gaming, RAM, GPU, procesador, SSD, 
+       disco duro, periféricos, ensamblaje PC">
       <meta name="description" content="Tienda de tecnologia, descubre el futuro en nuestas manos, descubre el gamer que hay en ti">
-      <meta name="author" content="Santiago Cuadros Primiciero, BHAS_PG57">
-      <meta name="robots" content="index, follow">
-      
+      <meta name="author" content="Santiago Cuadros Primiciero, BHAS_PG57, SUFODAP">
+      <meta name="robots" content="index, follow, max-image-preview:large">
+        
+        <meta name="description" content="SUFODAP - Descubre el futuro en nuestras manos. Tienda de tecnología especializada en componentes electrónicos y computadores de alto rendimiento para gamers, ingenieros, oficinas y más.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <!-- Open Graph (redes sociales como Facebook, WhatsApp, LinkedIn) -->
+        <meta property="og:locale" content="es_ES">
+        <meta property="og:site_name" content="SUFODAP">
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="SUFODAP | Equipos Gamer y Componentes Electrónicos">
+        <meta property="og:description" content="Tienda de tecnología y componentes de cómputo en Colombia. PC Gamer, componentes y periféricos para todos los sectores.">
+        <meta property="og:url" content="https://www.sufodap.com/">
+        <meta property="og:image" content="https://www.sufodap.com/assets/img/logo.png"> <!-- usa tu logo real o una imagen destacada -->
+
+        <!-- Canonical URL (importante para evitar contenido duplicado) -->
+        <link rel="canonical" href="https://www.sufodap.com/">
+s
       <link rel="stylesheet" href="css/bootstrap.min.css">
       <link rel="stylesheet" href="css/style.css">
       <link rel="stylesheet" href="css/responsive.css">
@@ -23,13 +40,78 @@
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css" media="screen">
       <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
 
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+      <!--Protección contra clickjacking-->
+      <meta http-equiv="Content-Security-Policy" content="frame-ancestors 'none';">
+
+        <!-- Protege contra XSS en navegadores antiguos -->
+        <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+
+        <!-- Fuerza que el navegador use HTTPS -->
+        <meta http-equiv="Strict-Transport-Security" content="max-age=31536000; includeSubDomains; preload">
+
+
 
         <style>
         body {
             font-family: 'Poppins', sans-serif;
         }
+        </style>
+
+        <style>
+          .social-floating {
+            position: fixed;
+            top: 50%;
+            left: 20px;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 1000;
+            }
+
+            .social-icon {
+            width: 50px; /* más uniforme */
+            height: 50px;
+            border-radius: 50%;
+            background-color: #fff;
+            color: #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            transition: transform 0.2s, background-color 0.2s;
+            font-size: 22px; /* un poco más grande para mejorar legibilidad */
+            text-decoration: none;
+            }
+
+            .social-icon:hover {
+            transform: scale(1.1);
+            }
+
+            /* Redes sociales específicas */
+            .facebook {
+            background-color: #3b5998;
+            color: white;
+            }
+
+            .instagram {
+            background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+            color: white;
+            }
+
+            .whatsapp {
+            background-color: #25d366;
+            color: white;
+            }
+
+            .tiktok {
+            background-color: #000000;
+            color: #69C9D0; /* azul TikTok */
+            }
+
         </style>
 
 
@@ -61,6 +143,10 @@
         border-radius: 6px;
         padding: 8px;
     }
+    #resultados {
+        margin: 0 !important;
+        padding: 0 !important;
+        }
     </style>
 
     <style>
@@ -1039,10 +1125,9 @@
                 </div>
             </div>
         </div>
-
     </header>
 
-        <section class="bg-light py-5">
+    <section class="bg-light py-5">
         <div class="container my-4">
             <div class="row text-center py-3">
                 <div class="col-lg-6 m-auto">
@@ -1197,7 +1282,7 @@
     </div>
     </footer>
 
-            <footer class="footer py-3 bg-dark text-light text-center">
+    <footer class="footer py-3 bg-dark text-light text-center">
         <div class="container">
             <p class="small mb-0">
             &copy; <script>document.write(new Date().getFullYear());</script>
@@ -1211,7 +1296,7 @@
             </a>
             </p>
         </div>
-        </footer>
+    </footer>
 
 
 <script>
@@ -1269,11 +1354,28 @@
   }
 </script>
       
-      <script src="js/jquery.min.js"></script>
-      <script src="js/bootstrap.bundle.min.js"></script>
-      <script src="js/jquery-3.0.0.min.js"></script>
-      <script src="js/custom.js"></script>
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/jquery-3.0.0.min.js"></script>
+<script src="js/custom.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<div class="social-floating">
+  <a href="https://www.facebook.com/tucuenta" class="social-icon facebook" target="_blank">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="https://www.instagram.com/tucuenta" class="social-icon instagram" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+  <a href="https://wa.me/tunumero" class="social-icon whatsapp" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <a href="https://www.tiktok.com/@tucuenta" class="social-icon tiktok" target="_blank">
+    <i class="fab fa-tiktok"></i>
+  </a>
+</div>
+
+
    </body>
 </html>
 
